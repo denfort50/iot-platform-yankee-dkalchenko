@@ -22,7 +22,7 @@ description = "Сервис управления устройствами: REST 
 
 java {
 	toolchain {
-		languageVersion = JavaLanguageVersion.of(24)
+		languageVersion = JavaLanguageVersion.of(25)
 	}
 }
 

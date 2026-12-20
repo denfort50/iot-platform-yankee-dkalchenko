@@ -20,7 +20,7 @@
 
 ## Технологический стек
 
-- **Языки**: Java 24, Go 1.25+ (**router-management-service**)
+- **Языки**: Java 25, Go 1.25+ (**router-management-service**)
 - **Backend‑фреймворки**: Spring Boot 3.5 (Web MVC, WebFlux, Security — JWT, OAuth2 Resource Server)
 - **Интеграция и устойчивость**: Spring Cloud OpenFeign, Resilience4j (circuit breaker, retry), gRPC (Go‑сервер и Java‑клиент)
 - **Маппинг и удобство разработки**: MapStruct, Lombok, Springdoc OpenAPI
@@ -210,7 +210,7 @@ iot-platform-yankee-dkalchenko/
 
 ---
 ## Быстрый старт
-> Требуется: **Docker** (compose), **JDK 24**, `make`.
+> Требуется: **Docker** (compose), **JDK 25**, `make`.
 
 ### Вариант A — через `Makefile` (рекомендуется)
 

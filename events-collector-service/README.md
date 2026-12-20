@@ -2,7 +2,7 @@
 
 ### Технологический стек
 
-- **Язык**: Java 24
+- **Язык**: Java 25
 - **Фреймворк**: Spring Boot 3.5 (Web, Scheduling, Data Redis, JDBC, Actuator)
 - **Kafka**: Spring for Apache Kafka, Confluent Avro Serializer, Schema Registry
 - **Хранение**: ClickHouse, Liquibase (в т.ч. `liquibase-clickhouse`)
@@ -173,7 +173,7 @@ Spring Boot Actuator и Micrometer (Prometheus, OTLP).
 
 ### Требования
 
-- Java 24
+- Java 25
 - Gradle
 - Docker
 - Доступный:

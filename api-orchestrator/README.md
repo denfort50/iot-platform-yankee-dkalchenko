@@ -6,7 +6,7 @@ OpenAPI‑контракт и публикуемые артефакты API вы
 
 ## Технологический стек
 
-- **Язык**: Java 24
+- **Язык**: Java 25
 - **Фреймворк**: Spring Boot 3.5 (WebFlux, OAuth2 Resource Server, Validation, Actuator)
 - **Интеграции**: Spring Cloud OpenFeign (+ LoadBalancer), gRPC (Netty), Resilience4j (circuit breaker, retry, time limiter)
 - **Наблюдаемость**: Micrometer (Prometheus), OpenTelemetry (трассировка, OTLP в Docker), Feign/Micrometer

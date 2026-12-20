@@ -2,7 +2,7 @@
 #   ./gradlew :api-orchestrator:bootJar
 #   docker build -f api-orchestrator/Dockerfile -t api-orchestrator:1.0.0 .
 
-FROM eclipse-temurin:24-jre-alpine
+FROM eclipse-temurin:25-jre-alpine
 WORKDIR /app
 RUN apk add --no-cache wget
 RUN adduser -D -g "" appuser

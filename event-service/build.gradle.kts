@@ -19,7 +19,7 @@ description = "Read-only REST API событий устройств из ClickHo
 
 java {
 	toolchain {
-		languageVersion = JavaLanguageVersion.of(24)
+		languageVersion = JavaLanguageVersion.of(25)
 	}
 }
 

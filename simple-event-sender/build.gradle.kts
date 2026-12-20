@@ -16,7 +16,7 @@ description = "Сервис для генерации событий в Kafka п
 
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(24)
+        languageVersion = JavaLanguageVersion.of(25)
     }
 }
 

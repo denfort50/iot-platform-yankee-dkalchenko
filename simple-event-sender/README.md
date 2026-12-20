@@ -2,7 +2,7 @@
 
 ### Технологический стек
 
-- **Язык**: Java 24
+- **Язык**: Java 25
 - **Фреймворк**: Spring Boot 3.5 (WebFlux, Validation, Actuator)
 - **Интеграция с Kafka**: Reactor Kafka, Spring for Apache Kafka
 - **Сериализация**: Apache Avro, Confluent Schema Registry
@@ -104,7 +104,7 @@
 
 ### Требования
 
-- Java 24
+- Java 25
 - Gradle
 - Docker
 - Доступный кластер Kafka и Schema Registry

@@ -3,7 +3,7 @@
 # затем: docker build -f device-service/Dockerfile -t device-service:1.0.0 .
 # Контекст сборки — корень репозитория (ожидается device-service/build/libs/*.jar).
 
-FROM eclipse-temurin:24-jre-alpine
+FROM eclipse-temurin:25-jre-alpine
 WORKDIR /app
 RUN apk add --no-cache wget
 RUN adduser -D -g "" appuser

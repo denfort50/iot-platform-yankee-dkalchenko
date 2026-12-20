@@ -2,7 +2,7 @@
 
 ### Технологический стек
 
-- **Язык**: Java 24
+- **Язык**: Java 25
 - **Фреймворк**: Spring Boot 3.5 (Web, JDBC, Actuator)
 - **Kafka**: Spring for Apache Kafka, Confluent Avro Serializer, Schema Registry
 - **Хранение**: PostgreSQL, Flyway (в т.ч. MultiShardFlywayMigrator для шардов)
@@ -103,7 +103,7 @@
 
 ### Требования
 
-- Java 24
+- Java 25
 - Gradle
 - Docker (для Kafka, Schema Registry и трёх инстансов PostgreSQL под шарды)
 - Доступные:

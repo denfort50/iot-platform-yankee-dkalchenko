@@ -3,7 +3,7 @@
 # затем: docker build -f failed-events-processor/Dockerfile -t failed-events-processor:1.0.0 .
 # Контекст сборки — корень репозитория.
 
-FROM eclipse-temurin:24-jre-alpine
+FROM eclipse-temurin:25-jre-alpine
 WORKDIR /app
 RUN apk add --no-cache wget
 RUN adduser -D -g "" appuser

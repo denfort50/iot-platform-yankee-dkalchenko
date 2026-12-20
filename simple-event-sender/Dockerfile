@@ -3,7 +3,7 @@
 # затем: docker build -f simple-event-sender/Dockerfile -t simple-event-sender:1.0.0 .
 # Контекст сборки — корень репозитория (ожидается simple-event-sender/build/libs/*.jar).
 
-FROM eclipse-temurin:24-jre-alpine
+FROM eclipse-temurin:25-jre-alpine
 WORKDIR /app
 RUN apk add --no-cache wget
 RUN adduser -D -g "" appuser
